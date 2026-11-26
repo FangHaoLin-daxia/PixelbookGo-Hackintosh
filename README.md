@@ -49,7 +49,7 @@ This project has currently been tested only on the following configuration:
 | Storage | 64GB / 128GB / 256GB eMMC |
 | Display | 13.3-inch LCD, 1920×1080 / 4K UHD with touchscreen |
 | Wireless Card | Intel Wireless-AC 9560, 2×2 802.11ac |
-| Bluetooth | Integrated into the Intel wireless card, Bluetooth 5.0 |
+| Bluetooth | Integrated into the Intel wireless card, Bluetooth 4.2 |
 | Ports | 2× USB-C, 3.5mm headphone jack |
 | Keyboard/Trackpad | Backlit keyboard, trackpad |
 | Audio | Built-in speakers, microphone, 3.5mm headphone jack |
